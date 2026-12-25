@@ -1,7 +1,7 @@
 {
-  "version": "0.20.0",
-  "release": "0.20",
-  "size": 20859904,
-  "sha256": "85132866c3769a7ad6a3b2b4d9314a379f2bba5bff9060e385969fd3f5b312b5",
-  "signature": "vj7i7iHLnSW0t9s44M0pzIhmYAmXT5gCEbqe7ROBYo5hOi/aNKaMUsRncfiN6++x2OgDQNl3iTb0uhs8grCMiw=="
+  "version": "0.21.0",
+  "release": "0.21",
+  "size": 20916224,
+  "sha256": "1bc23bfbeebe4b96218b3a6232afaf44dc8892275623c8c515c460605830de87",
+  "signature": "C6C7l6LkVojZ4uQuiQv9ijOWp7ylaetCFOdBTu4Bg0uvxCyy8Vce9VMZTRS2TXhPoXtegPawHUTcCEHyHG0ZHA=="
 }
